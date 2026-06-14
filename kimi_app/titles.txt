@@ -1,0 +1,73 @@
+Apply sin(A ± B) and cos(A ± B)
+Build tangent/normal equations from implicit or parametric derivatives
+Choose the partial-fractions template
+Classify a stationary point
+Compute fg(x) / gf(x)
+Compute successive iterates
+Convert a nonlinear model into a line
+Convert a sin x + b cos x into one wave
+Convert between trig ratios
+Convert tangent gradient to normal gradient
+Differentiate a composite function
+Differentiate a product
+Differentiate a quotient
+Differentiate e^(f(x)) forms
+Differentiate ln(f(x)) forms
+Differentiate sin x and cos x directly
+Differentiate through the hidden angle/variable
+Differentiate trig expressions
+Domain of f^-1 from range of f
+Eliminate the hidden angle/variable
+Evaluate a definite integral exactly
+Evaluate endpoints for a root interval
+Filter solutions by interval
+Find a model constant from starting data
+Find dx/dt and dy/dt
+Find f^-1(x)
+Find modulus intercepts
+Find modulus vertex
+Find partial-fractions constants
+Find tangent gradient at a point
+Find the growth/decay constant
+Find where tangent/normal meets the curve again
+Form and solve f\
+Form tangent/normal equation
+Integrate after partial fractions
+Integrate algebraic powers
+Integrate f\
+Interpret limiting value / asymptote
+Interpret y = |f(x)|
+Interpret y = e^(ax+b) + c
+Interpret y = f(|x|)
+Justify a root in an interval
+Keep units and context consistent
+Manipulate algebraic fractions cleanly
+Map a point under a transformation
+Notice derivative-pattern products
+Range of f^-1 from domain of f
+Read and manipulate basic exponential forms
+Rearrange into a fixed-point formula
+Recognise reverse chain structure
+Recover model constants from gradient/intercept
+Recover stationary-point coordinates
+Reduce a trig equation into solvable form
+Rewrite a function before using it
+Rewrite an integrand before integrating
+Rewrite with double-angle identities
+Rewrite with higher-angle identities
+Sequence a full trig proof
+Sketch sec x, cosec x and cot x
+Solve a standard trig equation
+Solve for time from model output
+Solve modulus equations and inequalities
+State function domain restrictions
+State function range from structure
+State modulus range
+State the root from the iteration
+Switch between equivalent trig identities
+Use a trig identity before integrating exactly
+Use dy/dx = (dy/dt)/(dx/dt)
+Use f\
+Use ln to solve exponential equations
+Use sec, cosec and cot in equations
+Use the model to predict a value

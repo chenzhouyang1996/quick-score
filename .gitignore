@@ -1,0 +1,37 @@
+# Dependencies and package caches
+node_modules/
+.npm-cache/
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Logs and local environment
+logs/
+*.log
+*.local
+.env
+.env.*
+
+# Editor and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Large source/reference files and generated OCR artifacts
+*.pdf
+ocr_*/
+**/ocr_*/
+**/*.ocr.json
+**/*.ocr.txt
+ocr_*/pages/
+**/ocr_*/pages/
+ocr_*/images/
+**/ocr_*/images/
